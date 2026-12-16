@@ -45,6 +45,10 @@ The apps are separate, but they are designed to pass work to one another, still 
 - **Installable and offline.** Each one installs as an app on a laptop, tablet or phone and keeps working without a connection.
 - **Easy to adopt.** They are plain web pages, so a school can open them from any device, with no rollout, licences or logins to manage.
 
+## More from the same collection
+
+Looking for work beyond education? The **[App showcase](https://github.com/RoseBenson/app-showcase)** covers web apps for planning, decisions, compliance, health information, creativity and play.
+
 ## A note on the repositories
 
 The four repositories linked above contain the published, ready-to-run sites. The full source code, tests and tooling are kept in private repositories.
