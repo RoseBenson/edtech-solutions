@@ -13,6 +13,7 @@ Every tool opens straight in the browser, with nothing to install and no account
 | **Storyhop** | Children aged 5 to 14, plus parents and teachers | A reading buddy with phonics, 60 stories, kind comprehension questions, vocabulary practice and a place to write. | [Open the app](https://rosebenson.github.io/storyhop-app/) | [Repository](https://github.com/RoseBenson/storyhop-app) |
 | **Rally** | Teachers and pupils aged about 8 to 16 | Builds quizzes in minutes and plays them as classroom games, with spaced revision, paper printouts and homework links. | [Open the app](https://rosebenson.github.io/rally-app/) | [Repository](https://github.com/RoseBenson/rally-app) |
 | **Accra Streets** | Children aged about 5 to 12 in Ghana, plus parents and teachers | A 3D map of Accra where children learn counting, money in cedis and pesewas, reading and rhythm by visiting a mall, market, trotro station, school and beach. | [Open the app](https://rosebenson.github.io/accra-streets-app/) | [Repository](https://github.com/RoseBenson/accra-streets-app) |
+| **Harambee Town** | Children aged about 5 to 12 in Kenya, plus parents and teachers | A 3D Nairobi-style town where children learn counting, money in shillings, measuring and reading in English and Kiswahili, and build a community project together. | [Open the app](https://rosebenson.github.io/harambee-town-app/) | [Repository](https://github.com/RoseBenson/harambee-town-app) |
 
 Each repository opens with its own README, which explains the tool in more detail. Every app also has an **Explore an example** option on its first screen, so you can see it with invented data before you try anything of your own.
 
@@ -32,6 +33,9 @@ Teachers build quizzes with eleven question types, or paste notes and let the ap
 
 ### Accra Streets: learning that feels like home
 A walkable, hand-built 3D map of Accra. Children visit twelve places, such as Accra Mall, Makola Market, the trotro station, the school and the beach, and learn through missions that make sense to them: filling a basket and paying in cedis and pesewas, working out trotro fares, reading stories at the storyteller's tree, and keeping rhythm at the Arts Centre. It has a guided first mission, a placement check, printable certificates and a guide for grown-ups. It works offline on older phones, stores only a nickname, and every item of local content carries a review status so Ghanaian reviewers can check it.
+
+### Harambee Town: a community built together
+A walkable 3D town with a matatu stage, a market, a shamba, a football pitch, a lake and the edge of a savanna park. Missions teach fares and change in shillings and cents, weighing in kilograms, area on the farm, tallies and graphs at the park gate, and reading and spelling in English with Kiswahili beside it. Every star earned helps the whole town build a shared project, such as a classroom block, and nothing is ever lost. It works offline on older phones, stores only a nickname, and all local content has been through a review.
 
 ## How the tools work together
 
@@ -55,6 +59,6 @@ Looking for work beyond education? The **[App showcase](https://github.com/RoseB
 
 ## A note on the repositories
 
-The five repositories linked above contain the published, ready-to-run sites. The full source code, tests and tooling are kept in private repositories.
+The six repositories linked above contain the published, ready-to-run sites. The full source code, tests and tooling are kept in private repositories.
 
 If you would like to talk about these tools, adapting one for your organisation, or building something similar for your learners, please get in touch through my GitHub profile.
