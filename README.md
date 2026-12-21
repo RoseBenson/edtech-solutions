@@ -14,6 +14,7 @@ Every tool opens straight in the browser, with nothing to install and no account
 | **Rally** | Teachers and pupils aged about 8 to 16 | Builds quizzes in minutes and plays them as classroom games, with spaced revision, paper printouts and homework links. | [Open the app](https://rosebenson.github.io/rally-app/) | [Repository](https://github.com/RoseBenson/rally-app) |
 | **Accra Streets** | Children aged about 5 to 12 in Ghana, plus parents and teachers | A 3D map of Accra where children learn counting, money in cedis and pesewas, reading and rhythm by visiting a mall, market, trotro station, school and beach. | [Open the app](https://rosebenson.github.io/accra-streets-app/) | [Repository](https://github.com/RoseBenson/accra-streets-app) |
 | **Harambee Town** | Children aged about 5 to 12 in Kenya, plus parents and teachers | A 3D Nairobi-style town where children learn counting, money in shillings, measuring and reading in English and Kiswahili, and build a community project together. | [Open the app](https://rosebenson.github.io/harambee-town-app/) | [Repository](https://github.com/RoseBenson/harambee-town-app) |
+| **Bridge Reader** | Children aged about 5 to 12 learning to read, plus parents and teachers | Stories that start in the child's own language (Akan Twi, Ga, Ewe, Kiswahili) and cross to English one step at a time, with a tool for teachers and families to write their own books. | [Open the app](https://rosebenson.github.io/bridge-reader-app/) | [Repository](https://github.com/RoseBenson/bridge-reader-app) |
 
 Each repository opens with its own README, which explains the tool in more detail. Every app also has an **Explore an example** option on its first screen, so you can see it with invented data before you try anything of your own.
 
@@ -37,6 +38,9 @@ A walkable, hand-built 3D map of Accra. Children visit twelve places, such as Ac
 ### Harambee Town: a community built together
 A walkable 3D town with a matatu stage, a market, a shamba, a football pitch, a lake and the edge of a savanna park. Missions teach fares and change in shillings and cents, weighing in kilograms, area on the farm, tallies and graphs at the park gate, and reading and spelling in English with Kiswahili beside it. Every star earned helps the whole town build a shared project, such as a classroom block, and nothing is ever lost. It works offline on older phones, stores only a nickname, and all local content has been through a review.
 
+### Bridge Reader: from the first language to English
+A reading app built on the idea that children read best when they begin in the language they speak at home. Each story can be read in five steps, from the home language only, through key English words and side-by-side text, to English alone, while a bridge is built across a river. Teachers, parents and community members can write, illustrate and record their own books, print them as bilingual booklets and share them. It has no machine translation and no computer voice for the home languages, works offline, and stores only a nickname. The starter stories were written by an AI model and are marked as waiting for a native speaker to check them; some Ga and Ewe books are deliberately left for speakers to write.
+
 ## How the tools work together
 
 The apps are separate, but they are designed to pass work to one another, still without any server in between.
@@ -59,6 +63,6 @@ Looking for work beyond education? The **[App showcase](https://github.com/RoseB
 
 ## A note on the repositories
 
-The six repositories linked above contain the published, ready-to-run sites. The full source code, tests and tooling are kept in private repositories.
+The seven repositories linked above contain the published, ready-to-run sites. The full source code, tests and tooling are kept in private repositories.
 
 If you would like to talk about these tools, adapting one for your organisation, or building something similar for your learners, please get in touch through my GitHub profile.
