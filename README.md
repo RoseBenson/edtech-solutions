@@ -15,6 +15,7 @@ Every tool opens straight in the browser, with nothing to install and no account
 | **Accra Streets** | Children aged about 5 to 12 in Ghana, plus parents and teachers | A 3D map of Accra where children learn counting, money in cedis and pesewas, reading and rhythm by visiting a mall, market, trotro station, school and beach. | [Open the app](https://rosebenson.github.io/accra-streets-app/) | [Repository](https://github.com/RoseBenson/accra-streets-app) |
 | **Harambee Town** | Children aged about 5 to 12 in Kenya, plus parents and teachers | A 3D Nairobi-style town where children learn counting, money in shillings, measuring and reading in English and Kiswahili, and build a community project together. | [Open the app](https://rosebenson.github.io/harambee-town-app/) | [Repository](https://github.com/RoseBenson/harambee-town-app) |
 | **Bridge Reader** | Children aged about 5 to 12 learning to read, plus parents and teachers | Stories that start in the child's own language (Akan Twi, Ga, Ewe, Kiswahili) and cross to English one step at a time, with a tool for teachers and families to write their own books. | [Open the app](https://rosebenson.github.io/bridge-reader-app/) | [Repository](https://github.com/RoseBenson/bridge-reader-app) |
+| **Axiom City** | Children aged about 8 to 14, plus teachers and parents | A bright 3D city where children take jobs that are solved with maths, from market stalls and courier runs to architecture and data, and earn their way to faster travel and new districts. | [Open the app](https://rosebenson.github.io/axiom-city-app/) | [Repository](https://github.com/RoseBenson/axiom-city-app) |
 
 Each repository opens with its own README, which explains the tool in more detail. Every app also has an **Explore an example** option on its first screen, so you can see it with invented data before you try anything of your own.
 
@@ -41,6 +42,9 @@ A walkable 3D town with a matatu stage, a market, a shamba, a football pitch, a 
 ### Bridge Reader: from the first language to English
 A reading app built on the idea that children read best when they begin in the language they speak at home. Each story can be read in five steps, from the home language only, through key English words and side-by-side text, to English alone, while a bridge is built across a river. Teachers, parents and community members can write, illustrate and record their own books, print them as bilingual booklets and share them. It has no machine translation and no computer voice for the home languages, works offline, and stores only a nickname. The starter stories were written by an AI model and are marked as waiting for a native speaker to check them; some Ga and Ewe books are deliberately left for speakers to write.
 
+### Axiom City: maths as the tool for the job
+An original, non-violent open-world game. Children roam a futuristic city, click a place on the map to travel there, and take multi-step missions where they must choose the right maths before they calculate it: a discount at the market, a delivery route, a floor plan, a bus timetable, a graph for the newsroom. There are 180 skills with fresh numbers every time, hints, kind feedback on common mistakes, spaced revision, a placement check and a class view for teachers. Every answer is checked by exact arithmetic. There are no punishing timers and no rankings, it works offline, and it stores only a nickname.
+
 ## How the tools work together
 
 The apps are separate, but they are designed to pass work to one another, still without any server in between.
@@ -63,6 +67,6 @@ Looking for work beyond education? The **[App showcase](https://github.com/RoseB
 
 ## A note on the repositories
 
-The seven repositories linked above contain the published, ready-to-run sites. The full source code, tests and tooling are kept in private repositories.
+The eight repositories linked above contain the published, ready-to-run sites. The full source code, tests and tooling are kept in private repositories.
 
 If you would like to talk about these tools, adapting one for your organisation, or building something similar for your learners, please get in touch through my GitHub profile.
