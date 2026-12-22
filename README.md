@@ -16,6 +16,7 @@ Every tool opens straight in the browser, with nothing to install and no account
 | **Harambee Town** | Children aged about 5 to 12 in Kenya, plus parents and teachers | A 3D Nairobi-style town where children learn counting, money in shillings, measuring and reading in English and Kiswahili, and build a community project together. | [Open the app](https://rosebenson.github.io/harambee-town-app/) | [Repository](https://github.com/RoseBenson/harambee-town-app) |
 | **Bridge Reader** | Children aged about 5 to 12 learning to read, plus parents and teachers | Stories that start in the child's own language (Akan Twi, Ga, Ewe, Kiswahili) and cross to English one step at a time, with a tool for teachers and families to write their own books. | [Open the app](https://rosebenson.github.io/bridge-reader-app/) | [Repository](https://github.com/RoseBenson/bridge-reader-app) |
 | **Axiom City** | Children aged about 8 to 14, plus teachers and parents | A bright 3D city where children take jobs that are solved with maths, from market stalls and courier runs to architecture and data, and earn their way to faster travel and new districts. | [Open the app](https://rosebenson.github.io/axiom-city-app/) | [Repository](https://github.com/RoseBenson/axiom-city-app) |
+| **Catalyst** | Children aged about 8 to 14, plus teachers and parents | A 3D science island where children scan creatures, rocks and weather into a field guide, run simulated experiments with fair tests and graphs, and complete research quests. | [Open the app](https://rosebenson.github.io/catalyst-app/) | [Repository](https://github.com/RoseBenson/catalyst-app) |
 
 Each repository opens with its own README, which explains the tool in more detail. Every app also has an **Explore an example** option on its first screen, so you can see it with invented data before you try anything of your own.
 
@@ -45,6 +46,9 @@ A reading app built on the idea that children read best when they begin in the l
 ### Axiom City: maths as the tool for the job
 An original, non-violent open-world game. Children roam a futuristic city, click a place on the map to travel there, and take multi-step missions where they must choose the right maths before they calculate it: a discount at the market, a delivery route, a floor plan, a bus timetable, a graph for the newsroom. There are 180 skills with fresh numbers every time, hints, kind feedback on common mistakes, spaced revision, a placement check and a class view for teachers. Every answer is checked by exact arithmetic. There are no punishing timers and no rankings, it works offline, and it stores only a nickname.
 
+### Catalyst: science by discovery
+An original, non-violent open-world game on a research archipelago. Children explore a 3D island with day, night and weather, aim a scanner at living things, rocks and weather, and answer an observation question to add each find to a Field Guide. Fifteen simulated experiments, such as pendulums, ramps, circuits, density, heating curves, food webs and orbits, follow the scientific method: a question, a prediction, a fair test, a data table, a graph and a conclusion. There are 70 research quests, new instruments and ways to travel, a printable research journal and a class view for teachers. The models are simplified and the app says so. It works offline, has no timers or rankings, and stores only a nickname.
+
 ## How the tools work together
 
 The apps are separate, but they are designed to pass work to one another, still without any server in between.
@@ -67,6 +71,6 @@ Looking for work beyond education? The **[App showcase](https://github.com/RoseB
 
 ## A note on the repositories
 
-The eight repositories linked above contain the published, ready-to-run sites. The full source code, tests and tooling are kept in private repositories.
+The nine repositories linked above contain the published, ready-to-run sites. The full source code, tests and tooling are kept in private repositories.
 
 If you would like to talk about these tools, adapting one for your organisation, or building something similar for your learners, please get in touch through my GitHub profile.
